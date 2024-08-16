@@ -1,6 +1,6 @@
 Semanas
 
-1. Design Scope canvas
+1. * Design Scope canvas
 
 2. * Documento consolidado de la Investigación de usuarios.
    * User persona card
