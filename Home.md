@@ -1,1 +1,9 @@
-Welcome to the misw4302-2024-14-ux-mejoramiento-de-la-experiencia-de-ususario wiki!
+## Proyecto UX/UI "Alarma"
+
+### Integrantes
+
+
+| Nombre                         | Correo                     |
+| ------------------------------ | -------------------------- |
+| Luis Alberto Mendoza Hernandez | l.mendozah@uniandes.edu.co |
+| Cristian Camilo Peña Florez| cc.pena2@uniandes.edu.co  |
